@@ -1,0 +1,10 @@
+version: "3.9"
+services:
+api:
+build: .
+image: local/flask-api:dev
+ports:
+- "8000:8000"
+environment:
+- APP_NAME=flask-api-dev
+restart: unless-stopped
